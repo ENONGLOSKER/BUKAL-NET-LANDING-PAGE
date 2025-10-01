@@ -14,6 +14,8 @@
     <!-- Google Fonts & Bootstrap -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tambahkan Bootstrap Icons CDN di <head> jika belum ada -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
 </head>
 <body>
     <!-- Navbar -->
@@ -54,7 +56,8 @@
                 WIFI Bukal Net memberikan akses internet cepat dan stabil untuk semua kebutuhan Anda. Dengan pelayanan gercep, kami memastikan koneksi yang lancar untuk pekerjaan, belajar, dan hiburan Anda.
             </p>
             <div class="d-flex justify-content-center gap-3 mb-5 action-buttons">
-                <a href="#" class="btn btn-dark btn-lg px-4 py-3 fw-medium">Daftar Gratis</a>
+                <!-- Tombol Daftar Gratis -->
+                <a href="#" class="btn btn-dark btn-lg px-4 py-3 fw-medium" data-bs-toggle="modal" data-bs-target="#daftarModal">Daftar Gratis</a>
                 <a href="https://wa.me/6283129278033?text=Halo%20Bukal%20Net.%20Saya%20ingin%20bertanya%20tentang%3A%0A%0A%E2%9C%85%20Pemasangan%20baru%0A%E2%9C%85%20Paket%20internet" class="btn btn-outline-dark btn-lg px-4 py-3 fw-medium" target="_blank">Hubungi Kami</a>
             </div>
             <div class="feature-icons-row d-flex flex-column flex-md-row justify-content-center align-items-center flex-wrap gap-4 pt-5 pb-4">
@@ -109,6 +112,32 @@
             </div>
         </div>
     </section>
+
+    <!-- Modal Daftar -->
+    <div class="modal fade" id="daftarModal" tabindex="-1" aria-labelledby="daftarModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 rounded-4 shadow-lg">
+          <div class="modal-header bg-dark text-white rounded-top-4">
+            <h5 class="modal-title" id="daftarModalLabel">
+              <i class="bi bi-info-circle me-2"></i>Informasi Pendaftaran
+            </h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body text-center py-4">
+            <img src="img/icons.svg" alt="Admin" style="width:48px;" class="mb-3">
+            <p class="fs-5 mb-3">Fitur daftar online <span class="fw-bold text-danger">belum tersedia</span>.<br>
+            Untuk sementara, silakan daftar langsung dengan menghubungi admin kami.</p>
+            <a href="https://wa.me/6283129278033?text=Halo%20Bukal%20Net.%20Saya%20ingin%20daftar%20sebagai%20pelanggan%20baru." target="_blank" class="btn btn-success btn-lg px-4 py-2 mb-2">
+              <i class="bi bi-whatsapp me-2"></i>Hubungi Admin via WhatsApp
+            </a>
+            <div class="mt-2 text-muted small">Admin akan membantu proses pendaftaran Anda.</div>
+          </div>
+          <div class="modal-footer bg-light rounded-bottom-4 justify-content-center">
+            <button type="button" class="btn btn-outline-dark px-4" data-bs-dismiss="modal">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Footer -->
     <footer class="bg-white text-center text-lg-start mt-auto py-4">
